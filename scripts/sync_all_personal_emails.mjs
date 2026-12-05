@@ -62,6 +62,15 @@ export const MASTER_PERSONAL_EMAILS = {
   'EMP-054': 'rajsoundar637@gmail.com',
   'EMP-055': 'vedhasivasankar.ss@gmail.com',
   'EMP-056': 'priyadharshinipanneerselvam24@gmail.com',
+  'EMP-057': 'anukalai1511@gmail.com',
+  'EMP-058': 'yamunashanmugam19122006@gmail.com',
+  'EMP-059': 'bharathi.mvbv@gmail.com',
+  'EMP-060': 'kirthirajakumar2230@gmail.com',
+  'EMP-061': 'samyuktha.sr1509@gmail.com',
+  'EMP-062': 'nivethashreenivi@gmail.com',
+  'EMP-063': 'suryamvs367@gmail.com',
+  'EMP-064': 'dharshankanagaraj09@gmail.com',
+  'EMP-065': 'joelthambiraj994@gmail.com',
   'USR-001': 'contactnexoratechs@gmail.com',
   'USR-002': 'alex.johnson.personal@gmail.com',
   'USR-003': 'sarah.miller.personal@gmail.com',
@@ -118,6 +127,15 @@ export const MASTER_PERSONAL_EMAILS = {
   'soundararaj@nexora.com': 'rajsoundar637@gmail.com',
   'vedha@nexora.com': 'vedhasivasankar.ss@gmail.com',
   'priyadharshini@nexora.com': 'priyadharshinipanneerselvam24@gmail.com',
+  'anustika@nexora.com': 'anukalai1511@gmail.com',
+  'yamuna@nexora.com': 'yamunashanmugam19122006@gmail.com',
+  'bharathipriya@nexora.com': 'bharathi.mvbv@gmail.com',
+  'kirthi@nexora.com': 'kirthirajakumar2230@gmail.com',
+  'samyuktha@nexora.com': 'samyuktha.sr1509@gmail.com',
+  'nivethashree@nexora.com': 'nivethashreenivi@gmail.com',
+  'surya@nexora.com': 'suryamvs367@gmail.com',
+  'dharshan@nexora.com': 'dharshankanagaraj09@gmail.com',
+  'joelthambiraj@nexora.com': 'joelthambiraj994@gmail.com',
   'admin@nexora.com': 'contactnexoratechs@gmail.com',
 
   // Names (lowercase)
@@ -127,7 +145,18 @@ export const MASTER_PERSONAL_EMAILS = {
   'kiruthika yoganand': 'kiruthikayoganand61205@gmail.com',
   'soundararaj': 'rajsoundar637@gmail.com',
   'priyadharshini': 'priyadharshinipanneerselvam24@gmail.com',
-  'priyadharshini panneerselvam': 'priyadharshinipanneerselvam24@gmail.com'
+  'priyadharshini panneerselvam': 'priyadharshinipanneerselvam24@gmail.com',
+  'anustika': 'anukalai1511@gmail.com',
+  'yamuna': 'yamunashanmugam19122006@gmail.com',
+  'bharathi priya m': 'bharathi.mvbv@gmail.com',
+  'kirthi': 'kirthirajakumar2230@gmail.com',
+  'kirthi r': 'kirthirajakumar2230@gmail.com',
+  'samyuktha': 'samyuktha.sr1509@gmail.com',
+  'nivethashree': 'nivethashreenivi@gmail.com',
+  'surya. s': 'suryamvs367@gmail.com',
+  'surya': 'suryamvs367@gmail.com',
+  'dharshan': 'dharshankanagaraj09@gmail.com',
+  'joel thambiraj': 'joelthambiraj994@gmail.com'
 };
 
 async function syncAll() {
